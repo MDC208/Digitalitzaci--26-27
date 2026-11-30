@@ -8,3 +8,4 @@ stock2 = {'formatge': 3, 'pa': 4}
 stock = stock1.copy()
 for clau, quantitat in stock2.items():
     stock[clau] = stock.get(clau, 0) + quantitat
+print(stock)
